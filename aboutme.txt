@@ -1,0 +1,11 @@
+Hello GitHub!
+
+My name is Praveen Vaddar.
+I am a Computer Science Engineering student at Presidency University, Bengaluru.
+
+I am currently learning:
+- Java
+- Git & GitHub
+- HTML, CSS, JavaScript
+
+My goal is to become a skilled software developer.
